@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+android/
+ios/
+*.db
+*.keystore
+.env
+.env.local
+firebase-admin-sdk.json
+dev.log
+server.log
+.DS_Store
+*.apk
+*.aab
